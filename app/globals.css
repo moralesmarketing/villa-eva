@@ -1,26 +1,93 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-sand: #f4ecdd;
+  --color-sand-deep: #ebe0cb;
+  --color-cream: #faf6ec;
+  --color-ink: #2b2621;
+  --color-ink-soft: #4a423a;
+  --color-terracotta: #b25a3b;
+  --color-terracotta-deep: #9a4a2f;
+  --color-azure: #275a6b;
+  --color-azure-deep: #1c434f;
+  --color-olive: #6f7a45;
+  --color-bougainvillea: #b23a63;
+  --color-ochre: #c99a4a;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-sand: var(--color-sand);
+  --color-sand-deep: var(--color-sand-deep);
+  --color-cream: var(--color-cream);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-terracotta: var(--color-terracotta);
+  --color-terracotta-deep: var(--color-terracotta-deep);
+  --color-azure: var(--color-azure);
+  --color-azure-deep: var(--color-azure-deep);
+  --color-olive: var(--color-olive);
+  --color-bougainvillea: var(--color-bougainvillea);
+  --color-ochre: var(--color-ochre);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), Georgia, serif;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.eyebrow {
+  font-family: var(--font-body), sans-serif;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 2rem;
+  background-color: var(--color-terracotta);
+  color: var(--color-cream);
+  font-family: var(--font-body), sans-serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 2px;
+  transition: background-color 0.25s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-terracotta-deep);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 2rem;
+  background-color: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  font-family: var(--font-body), sans-serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 2px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-secondary:hover {
+  background-color: currentColor;
+  color: var(--color-ink);
 }
