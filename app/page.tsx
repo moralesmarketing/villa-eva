@@ -31,8 +31,8 @@ export default function Home() {
             <Link href="/book-now" className="btn-primary">
               Book Your Stay
             </Link>
-            <Link href="/our-story" className="btn-secondary text-cream">
-              <span>Discover the Story</span>
+            <Link href="/our-story" className="btn-outline-light">
+              Discover the Story
             </Link>
           </div>
         </div>
@@ -163,8 +163,8 @@ export default function Home() {
             ))}
           </div>
           <div className="text-center mt-14">
-            <Link href="/rooms" className="btn-secondary text-ink">
-              <span>See All Rooms</span>
+            <Link href="/rooms" className="btn-outline-dark">
+              See All Rooms
             </Link>
           </div>
         </div>
@@ -214,8 +214,8 @@ export default function Home() {
             ))}
           </div>
           <div className="text-center mt-14">
-            <Link href="/experience-anacapri" className="btn-secondary text-ink">
-              <span>Explore Anacapri</span>
+            <Link href="/experience-anacapri" className="btn-outline-dark">
+              Explore Anacapri
             </Link>
           </div>
         </div>

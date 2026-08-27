@@ -69,15 +69,14 @@ h1, h2, h3, h4, .font-display {
   background-color: var(--color-terracotta-deep);
 }
 
-.btn-secondary {
+.btn-outline-light,
+.btn-outline-dark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
   padding: 0.9rem 2rem;
   background-color: transparent;
-  color: inherit;
-  border: 1px solid currentColor;
   font-family: var(--font-body), sans-serif;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -87,7 +86,22 @@ h1, h2, h3, h4, .font-display {
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-.btn-secondary:hover {
-  background-color: currentColor;
+.btn-outline-light {
+  color: var(--color-cream);
+  border: 1px solid var(--color-cream);
+}
+
+.btn-outline-light:hover {
+  background-color: var(--color-cream);
   color: var(--color-ink);
+}
+
+.btn-outline-dark {
+  color: var(--color-ink);
+  border: 1px solid var(--color-ink);
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--color-ink);
+  color: var(--color-cream);
 }

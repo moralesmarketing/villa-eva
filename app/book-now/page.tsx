@@ -44,8 +44,8 @@ export default function BookNowPage() {
             <a href={`tel:${business.phone.replace(/\s/g, "")}`} className="btn-primary">
               Call {business.phone}
             </a>
-            <a href={`mailto:${business.email}`} className="btn-secondary text-ink">
-              <span>{business.email}</span>
+            <a href={`mailto:${business.email}`} className="btn-outline-dark">
+              {business.email}
             </a>
           </div>
         </div>
@@ -64,9 +64,9 @@ export default function BookNowPage() {
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-secondary text-ink"
+                className="btn-outline-dark"
               >
-                <span>{link.name}</span>
+                {link.name}
               </a>
             ))}
           </div>
